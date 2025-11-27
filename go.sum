@@ -1,0 +1,5 @@
+github.com/a-h/templ v0.2.202 h1:Tgnv65XXh45a0BqHdDBdKteeI6oK0VSnPd+Xi6jRpjw=
+github.com/a-h/templ v0.2.202/go.mod h1:5gDEqNuKX2vetyHo3MLYDLZWWWhRInJoAqk30GWzpgk=
+github.com/google/go-cmp v0.5.9 h1:O2Tfq5qg4qc4AmwVlvv0oLiVAGB7enBSJ2x2DqQFi38=
+github.com/gopherjs/gopherjs v1.19.0-beta2 h1:7UXqw60dgkFBUJ7ISFfPUkR37KfWPRStvFlN8b44IU4=
+github.com/gopherjs/gopherjs v1.19.0-beta2/go.mod h1:2WavbyDw5YmfMgwzeuZQ+rK6sxrzCy5vJ/vLriB+Mpw=
